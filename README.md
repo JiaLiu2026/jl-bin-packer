@@ -40,11 +40,11 @@ randomly generated items (dimensions between 2 and 20 units).
 
 | n_items | bins_used | unpacked | density | ms  |
 |---------|-----------|----------|---------|-----|
-| 10      | TODO      | TODO     | TODO    | TODO|
-| 25      | TODO      | TODO     | TODO    | TODO|
-| 50      | TODO      | TODO     | TODO    | TODO|
-| 100     | TODO      | TODO     | TODO    | TODO|
-| 200     | TODO      | TODO     | TODO    | TODO|
+| 10      | 1         | 0        | 4.8%    | 0.1 |
+| 25      | 1         | 0        | 23.1%   | 0.7 |
+| 50      | 1         | 0        | 46.6%   | 2.9 |
+| 100     | 2         | 0        | 48.0%   | 12.5|
+| 200     | 3         | 0        | 70.1%   | 49.8|
 
 (Run `python benchmarks.py` and paste the output here.)
 
